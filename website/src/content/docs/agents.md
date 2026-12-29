@@ -3,6 +3,14 @@ title: Using with Agents & LLMs
 description: Point models at the docs and use machine-readable output.
 ---
 
+## Connect an AI assistant
+
+To let an assistant such as Claude or ChatGPT read your inventory without the CLI, use the
+[Stocksmith AI connection](https://api.stocksmith.dev/agents/). It is read only and available
+on every plan.
+
+The CLI itself needs an API key, which needs the Business or Growth plan.
+
 ## Feed the docs to a model
 
 The full documentation is available as plain text for LLM context:

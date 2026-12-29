@@ -3,6 +3,9 @@ title: Authentication
 description: How the Stocksmith CLI resolves and stores your API token.
 ---
 
+API keys are available on the Business and Growth plans, trials on those plans included.
+Create one in Stocksmith under **Settings → API Keys**.
+
 ## Logging in
 
 ```sh
@@ -29,3 +32,10 @@ The token is resolved in this order — first match wins:
 3. stored profile (`~/.stocksmith/config.toml`)
 
 A missing token yields a clear error and exit code `3`.
+
+## Writing data
+
+The CLI cannot send a request body, so creating and updating records is not possible. The one
+change it can make is a delete, with `stocksmith api DELETE <path>` and a key that is allowed
+to change data. A successful delete returns no body, and the CLI then prints a `parse JSON`
+error even though the record was deleted.

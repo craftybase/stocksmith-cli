@@ -4,6 +4,11 @@ The official command-line interface for the [Stocksmith](https://stocksmith.io) 
 
 Full docs: **https://cli.stocksmith.dev**
 
+You need a Stocksmith API key, which is available on the Business and Growth plans (trials on
+those plans included). The CLI cannot send a request body, so it cannot create or update records.
+To connect an AI assistant instead, see the
+[Stocksmith AI connection](https://api.stocksmith.dev/agents/).
+
 ## Install
 
 ```sh
